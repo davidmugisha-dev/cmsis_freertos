@@ -1,0 +1,22 @@
+# Build Folders (Binaries & Objects)
+Debug/
+Release/
+bin/
+obj/
+
+# Local IDE/User Settings
+.settings/
+.metadata/
+*.launch
+
+# Compiled Files
+*.o
+*.elf
+*.list
+*.map
+*.hex
+*.bin
+
+# Temporary Files
+*.bak
+*.dep
